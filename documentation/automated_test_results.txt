@@ -1,0 +1,21 @@
+test_01_database_tables (test_database.TestAccommoTrack.test_01_database_tables) ... ok
+test_02_create_student (test_database.TestAccommoTrack.test_02_create_student) ... ok
+test_03_duplicate_email (test_database.TestAccommoTrack.test_03_duplicate_email) ... ok
+test_04_duplicate_card (test_database.TestAccommoTrack.test_04_duplicate_card) ... ok
+test_05_create_request (test_database.TestAccommoTrack.test_05_create_request) ... ok
+test_06_invalid_foreign_key (test_database.TestAccommoTrack.test_06_invalid_foreign_key) ... ok
+test_07_invalid_request_status (test_database.TestAccommoTrack.test_07_invalid_request_status) ... ok
+test_08_update_request (test_database.TestAccommoTrack.test_08_update_request) ... ok
+test_09_administrative_action (test_database.TestAccommoTrack.test_09_administrative_action) ... ok
+test_10_schedule_appointment (test_database.TestAccommoTrack.test_10_schedule_appointment) ... ok
+test_11_valid_card_lookup (test_database.TestAccommoTrack.test_11_valid_card_lookup) ... ok
+test_12_invalid_card_lookup (test_database.TestAccommoTrack.test_12_invalid_card_lookup) ... ok
+test_13_checkin_and_duplicate_prevention (test_database.TestAccommoTrack.test_13_checkin_and_duplicate_prevention) ... ok
+test_14_status_report (test_database.TestAccommoTrack.test_14_status_report) ... ok
+test_15_transaction_rollback (test_database.TestAccommoTrack.test_15_transaction_rollback) ... ok
+test_16_database_integrity (test_database.TestAccommoTrack.test_16_database_integrity) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.353s
+
+OK
